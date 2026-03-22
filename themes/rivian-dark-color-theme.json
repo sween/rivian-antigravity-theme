@@ -1,0 +1,140 @@
+{
+  "name": "Rivian Dark Adventure",
+  "type": "dark",
+  "colors": {
+    "editor.background": "#151A1B",
+    "editor.foreground": "#F5F6F7",
+    "sideBar.background": "#0E1213",
+    "sideBar.foreground": "#F5F6F7",
+    "sideBarSectionHeader.background": "#004C46",
+    "sideBarSectionHeader.foreground": "#FFFFFF",
+    "activityBar.background": "#004C46",
+    "activityBar.foreground": "#FFD200",
+    "activityBar.inactiveForeground": "#F5F6F766",
+    "editorCursor.foreground": "#FFD200",
+    "editor.lineHighlightBackground": "#004C4622",
+    "editor.selectionBackground": "#004C4688",
+    "editorIndentGuide.background1": "#4A575933",
+    "editorIndentGuide.activeBackground1": "#FFD20066",
+    "statusBar.background": "#004C46",
+    "statusBar.foreground": "#FFFFFF",
+    "titleBar.activeBackground": "#0E1213",
+    "titleBar.activeForeground": "#F5F6F7",
+    "tab.activeBackground": "#151A1B",
+    "tab.activeForeground": "#FFD200",
+    "tab.inactiveBackground": "#0E1213",
+    "tab.inactiveForeground": "#F5F6F766",
+    "tab.border": "#151A1B",
+    "list.hoverBackground": "#004C4644",
+    "list.activeSelectionBackground": "#FFD20022",
+    "list.activeSelectionForeground": "#FFD200",
+    "button.background": "#FFD200",
+    "button.foreground": "#151A1B",
+    "input.background": "#1F2628",
+    "input.foreground": "#F5F6F7"
+  },
+  "tokenColors": [
+    {
+      "name": "Keywords and Storage",
+      "scope": [
+        "keyword",
+        "storage.type",
+        "storage.modifier",
+        "variable.language.this"
+      ],
+      "settings": {
+        "foreground": "#FFD200",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "Functions and Methods",
+      "scope": [
+        "entity.name.function",
+        "support.function",
+        "variable.function"
+      ],
+      "settings": {
+        "foreground": "#F5F6F7"
+      }
+    },
+    {
+      "name": "Strings",
+      "scope": [
+        "string",
+        "punctuation.definition.string"
+      ],
+      "settings": {
+        "foreground": "#A3B18A"
+      }
+    },
+    {
+      "name": "Variables",
+      "scope": [
+        "variable",
+        "variable.parameter",
+        "variable.other.property"
+      ],
+      "settings": {
+        "foreground": "#E0E0E0"
+      }
+    },
+    {
+      "name": "Comments",
+      "scope": [
+        "comment",
+        "punctuation.definition.comment"
+      ],
+      "settings": {
+        "foreground": "#4A5759",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Constants and Numbers",
+      "scope": [
+        "constant.numeric",
+        "constant.language",
+        "support.constant",
+        "constant.character",
+        "constant.other"
+      ],
+      "settings": {
+        "foreground": "#FFD200"
+      }
+    },
+    {
+      "name": "Types and Classes",
+      "scope": [
+        "entity.name.type",
+        "entity.name.class",
+        "support.class",
+        "support.type"
+      ],
+      "settings": {
+        "foreground": "#004C46",
+        "fontStyle": "underline"
+      }
+    },
+    {
+      "name": "Tags (HTML/XML)",
+      "scope": [
+        "entity.name.tag",
+        "punctuation.definition.tag",
+        "meta.tag.sgml"
+      ],
+      "settings": {
+        "foreground": "#FFD200"
+      }
+    },
+    {
+      "name": "Attributes",
+      "scope": [
+        "entity.other.attribute-name"
+      ],
+      "settings": {
+        "foreground": "#A3B18A"
+      }
+    }
+  ]
+}

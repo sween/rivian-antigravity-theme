@@ -1,0 +1,30 @@
+{
+  "name": "deezwatts-rivian",
+  "icon": "rivianicon.png",
+  "displayName": "Deezwatts Rivian Antigravity Theme",
+  "description": "Rivian's aesthetic is top-tier—it manages to feel rugged and outdoorsy while staying incredibly clean and \"tech-forward\" so lets use a theme that matches factoritory colors",
+  "publisher": "Ron Sweeney (sween@linux.com)",
+  "version": "0.0.2",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "id": "rivian-dark-forest",
+        "label": "Rivian Dark (Forest)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/rivian-dark-color-theme.json"
+      },
+      {
+        "id": "rivian-dark-blue",
+        "label": "Rivian Dark (Blue)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/rivian-dark-color-theme-blue.json"
+      }
+    ]
+  }
+}
